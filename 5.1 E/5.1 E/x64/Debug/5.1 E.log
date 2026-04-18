@@ -1,0 +1,6 @@
+﻿  Fraction.cpp
+  main.cpp
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.1 E\5.1 E\Fraction.cpp(101,42): warning C4244: '=': conversion from 'double' to 'unsigned short', possible loss of data
+  Object.cpp
+  Generating Code...
+  5.1 E.vcxproj -> C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.1 E\5.1 E\x64\Debug\5.1 E.exe

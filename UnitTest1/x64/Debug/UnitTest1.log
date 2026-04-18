@@ -1,0 +1,6 @@
+﻿  UnitTest1.cpp
+C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.1 E\5.1 E\Fraction.cpp(101,42): warning C4244: '=': conversion from 'double' to 'unsigned short', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.1 E\5.1 E\x64\Debug\UnitTest1.lib and object C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.1 E\5.1 E\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 5\5.1 E\5.1 E\x64\Debug\UnitTest1.dll
